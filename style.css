@@ -443,6 +443,30 @@ h3 {
   border: 1px solid var(--line);
   border-radius: 12px;
 }
+.online-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.online-links a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #bac0cc;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.online-links a i {
+  font-size: 1.3rem;
+  color: #d3a0c1;
+}
+
+.online-links a:hover {
+  color: #d3a0c1;
+}
 .info a {
   text-decoration: underline;
   text-underline-offset: 4px;
