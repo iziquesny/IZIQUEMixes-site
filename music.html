@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <link rel="icon" type="image/png" href="images/synthizlogo.jpg">
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#0c0e12" />
@@ -10,15 +11,30 @@
     />
     <title>Music &amp; Archives | IZIQUEMixes</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
     <script defer src="script.js"></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="wrap nav">
-        <a class="brand" href="index.html" aria-label="IZIQUEMixes homepage"
-          >IZIQUE<span>Mixes</span></a
-        ><button
+        <a class="brand" href="index.html"
+          aria-label="IZIQUEMixes homepage">
+
+          <img
+            src="images/synthizlogo.jpg"
+            alt=""
+            class="brand-logo"
+            width="36"
+            height="36"
+          >
+
+          <span class="brand-wordmark">
+            IZIQUE<span class="brand-accent">Mixes</span>
+          </span>
+
+          </a>
+         <button
           class="menu"
           type="button"
           aria-label="Toggle navigation"
@@ -120,16 +136,43 @@
     <footer class="footer">
       <div class="wrap foot-inner">
         <div>
-          © <span data-year>2026</span> IZIQUEMixes · Built with HTML, CSS &
+          © <span data-year>2026</span> IZIQUESNY · Built with HTML, CSS &
           JavaScript.
         </div>
         <div class="foot-links">
+          <span class="social-label">Follow me on socials:</span>
+
+        <a
+          href="https://www.youtube.com/@IziqueMixes"
+          class="social-link"
+          aria-label="YouTube"
+          title="YouTube"
+          target="_blank"
+          rel="noopener noreferrer"
+          >
+            <i class="bi bi-youtube" aria-hidden="true"></i>
+          </a>
+
+        <a href="https://www.instagram.com/iziquemixes/"
+           class="social-link"
+           aria-label="Instagram"
+           title="Instagram"
+           target="_blank"
+           rel="noopener noreferrer">
+           <i class="bi bi-instagram" aria-hidden="true"></i>
+          </a>
+
           <a
-            href="https://www.youtube.com/@IziqueMixes"
+            href="https://x.com/iziquesny"
+            class="social-link"
+            aria-label="X"
+            title="X"
             target="_blank"
             rel="noopener noreferrer"
-            >YouTube ↗</a
-          ><a href="about.html">Contact</a>
+           >
+            <i class="bi bi-twitter-x" aria-hidden="true"></i>
+          </a>
+
         </div>
       </div>
     </footer>
