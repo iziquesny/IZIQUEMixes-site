@@ -708,3 +708,70 @@ button:focus-visible {
   padding: 100px 0;
 }
 
+/* Clickable project cards */
+a.entry.project-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+a.entry.project-link:hover {
+  border-color: var(--pink);
+  transform: translateY(-3px);
+}
+
+.project-action {
+  display: inline-block;
+  margin-top: 18px;
+  color: var(--pink);
+  font-weight: 700;
+}
+
+/* Individual music project headings */
+.project-hero h1 {
+  font-size: clamp(2.2rem, 4vw, 3.4rem);
+  max-width: 1000px;
+  line-height: 1.12;
+}
+
+/* Back navigation */
+.back-link {
+  display: inline-block;
+  margin-bottom: 32px;
+  color: var(--pink);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+/* Smaller headings for individual project pages */
+.page-hero.project-hero h1 {
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  line-height: 1.15;
+  max-width: 1100px;
+  margin-bottom: 24px;
+}
+
+/* Full-width project video */
+.project-media {
+  width: 100%;
+  max-width: 1100px;
+  aspect-ratio: 16 / 9;
+  margin: 24px 0 48px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #000;
+}
+
+.project-media iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
