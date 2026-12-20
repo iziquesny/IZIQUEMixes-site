@@ -775,3 +775,159 @@ a.entry.project-link:hover {
   border: none;
 }
 
+/* Compact layout for individual project pages */
+
+/* Project introduction */
+.page-hero.project-hero {
+  padding-top: 44px;
+  padding-bottom: 16px;
+}
+
+/* Video section */
+.section.project-video-section {
+  padding-top: 8px;
+  padding-bottom: 12px;
+}
+
+/* Reduce space around video */
+.project-video-section .project-media {
+  margin: 12px 0 0;
+}
+
+/* Project documentation section */
+.section.project-details-section {
+  padding-top: 14px;
+  padding-bottom: 42px;
+}
+
+/* Smaller documentation headings */
+.project-details-section h2 {
+  font-size: 1.8rem;
+  margin-top: 26px;
+  margin-bottom: 8px;
+}
+
+/* Remove excess spacing above first heading */
+.project-details-section .wrap > h2:first-child {
+  margin-top: 0;
+}
+
+/* Paragraph spacing */
+.project-details-section p {
+  margin-bottom: 12px;
+}
+
+/* Archival research content */
+.archive-research,
+.project-overview {
+  max-width: 820px;
+  line-height: 1.8;
+}
+
+.archive-research h2,
+.project-overview h2 {
+  font-size: 1.8rem;
+  margin-bottom: 24px;
+}
+
+.archive-research h3 {
+  font-size: 1.35rem;
+  margin-top: 36px;
+  margin-bottom: 14px;
+  color: var(--text);
+}
+
+.archive-research p,
+.project-overview p {
+  color: #bac0cc;
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+/* Archived song listings */
+.archive-song-list {
+  padding-left: 24px;
+  margin: 20px 0 28px;
+  color: #bac0cc;
+}
+
+.archive-song-list li {
+  margin-bottom: 8px;
+}
+
+/* Tracklist */
+.archive-tracklist {
+  max-width: 820px;
+  margin-top: 48px;
+}
+
+.archive-tracklist h2 {
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+}
+
+.tracklist-intro {
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+.archive-tracklist ol {
+  padding-left: 28px;
+  color: #bac0cc;
+}
+
+.archive-tracklist li {
+  padding-left: 8px;
+  margin-bottom: 12px;
+}
+
+.archive-tracklist li::marker {
+  color: var(--pink);
+  font-weight: 700;
+}
+
+/* Inline archival citations */
+.citation-ref a {
+  color: var(--pink);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-decoration: none;
+  margin-left: 3px;
+}
+
+.citation-ref a:hover {
+  text-decoration: underline;
+}
+
+/* Sources and references */
+.archive-sources {
+  max-width: 820px;
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.archive-sources h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.archive-sources li {
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.archive-sources li strong {
+  color: var(--text);
+}
+
+.archive-sources li p {
+  margin: 6px 0;
+}
+
+.archive-sources li a {
+  color: var(--pink);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
