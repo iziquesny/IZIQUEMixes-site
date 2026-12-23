@@ -457,11 +457,23 @@ h3 {
   font-size: 0.85rem;
   color: #8f97a6;
 }
+
 .about-grid {
   display: grid;
-  grid-template-columns: 1.3fr 0.7fr;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
   gap: 30px;
+  align-items: start;
 }
+
+.about-grid > * {
+  min-width: 0;
+}
+
+.about-grid .info {
+  width: 100%;
+}
+
+
 .info {
   background: var(--surface);
   padding: 24px;
@@ -664,6 +676,20 @@ button:focus-visible {
     object-fit: cover;
     object-position: center 8%;
   }
+  /* Portrait image inside About sidebar */
+aside.info figure img.portrait-photo {
+  display: block;
+  width: 100%;
+  max-width: 320px;
+  height: 360px;
+  object-fit: cover;
+  object-position: center 8%;
+  border-radius: 12px;
+}
+
+aside.info figure {
+  margin: 20px 0 0;
+}
 .about-gallery figcaption {
   margin-top: 12px;
   color: #bac0cc;
