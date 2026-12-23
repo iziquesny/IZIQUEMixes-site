@@ -22,6 +22,3 @@ Visit http://localhost:8000 and stop the server with Ctrl+C.
 - `script.js`: mobile menu and copyright year
 
 The site uses Google Fonts when online, falling back to system fonts offline. No build step or third-party JavaScript is required.
-
-- Only publish images, recordings, and videos you own or have permission to reuse.
-- Don't put passwords, tokens, private network addresses or sensitive logs into a public repository.
