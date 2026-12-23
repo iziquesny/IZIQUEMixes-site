@@ -931,3 +931,128 @@ a.entry.project-link:hover {
   text-underline-offset: 4px;
 }
 
+/* Certifications & Education */
+
+.credentials-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 22px;
+  align-items: stretch;
+}
+
+.credential-card {
+  padding: 28px;
+}
+
+.credential-card h3 {
+  font-size: 1.5rem;
+  margin: 4px 0 20px;
+}
+
+.credential-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.credential-list li {
+  color: #bac0cc;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.credential-list li:last-child {
+  border-bottom: none;
+}
+
+.credential-card p {
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.credential-degree {
+  color: var(--text) !important;
+  font-weight: 700;
+}
+
+.credential-status {
+  display: inline-block;
+  border: 1px solid var(--blue);
+  border-radius: 100px;
+  padding: 5px 12px;
+  color: var(--blue);
+  font-size: 0.8rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* Mobile layout */
+@media (max-width: 760px) {
+  .credentials-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cyber-hero {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(12, 14, 18, 0.96),
+      rgba(12, 14, 18, 0.65)
+    ),
+    url("images/pctower.jpeg");
+
+  background-size: cover;
+  background-position: center 40%;
+  background-repeat: no-repeat;
+  padding: 100px 0;
+}
+
+/* Journal page banner */
+.journal-hero {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(12, 14, 18, 0.96),
+      rgba(12, 14, 18, 0.65)
+    ),
+    url("images/thejournal.jpeg");
+
+  background-size: cover;
+  background-position: center 50%;
+  background-repeat: no-repeat;
+
+  padding: 100px 0;
+}
+
+/* Journal page organization */
+
+.journal-section {
+  padding-top: 45px;
+  padding-bottom: 35px;
+}
+
+.journal-placeholder {
+  max-width: 100%;
+  padding: 32px;
+}
+
+.journal-placeholder h2 {
+  font-size: 1.5rem;
+  margin-bottom: 14px;
+}
+
+.journal-placeholder p {
+  max-width: 750px;
+  line-height: 1.75;
+  margin-bottom: 0;
+}
+
+#journal-topics .project {
+  min-height: 210px;
+}
+
+#journal-topics .project h3 {
+  font-size: 1.3rem;
+}
+
