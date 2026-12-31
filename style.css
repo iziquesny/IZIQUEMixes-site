@@ -1082,3 +1082,137 @@ a.entry.project-link:hover {
   font-size: 1.3rem;
 }
 
+/* New Year 2027 announcement */
+
+.new-year-announcement {
+  padding: 36px 40px;
+  margin-bottom: 50px;
+
+  background: linear-gradient(
+    115deg,
+    #251a28,
+    #161a22
+  );
+
+  border: 1px solid #564052;
+  border-radius: 15px;
+}
+
+.new-year-announcement h2 {
+  font-size: clamp(1.8rem, 3.5vw, 2.7rem);
+  margin: 14px 0 20px;
+}
+
+.new-year-announcement h2 span {
+  color: var(--pink);
+}
+
+.new-year-announcement p {
+  max-width: 850px;
+  color: #c3bdc9;
+  line-height: 1.8;
+  margin-bottom: 14px;
+}
+
+.announcement-signature {
+  display: block;
+  margin-top: 22px;
+  color: var(--pink);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Mobile adjustments */
+@media (max-width: 760px) {
+  .new-year-announcement {
+    padding: 26px 22px;
+    margin-bottom: 32px;
+  }
+}
+
+/* Homepage latest YouTube uploads */
+
+.latest-videos {
+  margin-bottom: 65px;
+}
+
+.latest-video-player {
+  width: 100%;
+  max-width: 920px;
+  aspect-ratio: 16 / 9;
+
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+
+  background: #000;
+}
+
+.latest-video-player iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+@media (max-width: 760px) {
+  .latest-videos {
+    margin-bottom: 40px;
+  }
+}
+
+/
+/* Individual project titles */
+.page-hero.project-hero h1 {
+  font-size: clamp(2rem, 8vw, 2.6rem);
+  line-height: 1.12;
+}
+
+/* Project introductions */
+.page-hero.project-hero .lead {
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+/* Video section headings */
+.project-video-section h2 {
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+/* Homepage About card - mobile */
+@media (max-width: 760px) {
+
+  .feature {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 28px;
+    padding: 26px;
+  }
+
+  .feature img.feature-photo {
+    display: block;
+    width: 100%;
+    max-width: 340px;
+    height: 300px;
+    object-fit: cover;
+    object-position: center 30%;
+    border-radius: 14px;
+    align-self: center;
+  }
+
+}
+
+/* Mobile restoration descriptions */
+@media (max-width: 760px) {
+
+  .restoration-description {
+    font-size: 0.95rem;
+    line-height: 1.65;
+    color: var(--muted);
+    margin-bottom: 22px;
+  }
+
+}
+
