@@ -1316,3 +1316,59 @@ a.entry.project-link:hover {
     padding: 10px 4px;
   }
 }
+.detailed-tracklist {
+  padding-left: 32px;
+  margin: 0;
+}
+
+.detailed-tracklist li {
+  color: #bac0cc;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.detailed-tracklist li::marker {
+  color: var(--pink);
+  font-weight: 700;
+}
+
+.detailed-tracklist li:last-child {
+  border-bottom: none;
+}
+
+.detailed-tracklist li {
+  display: list-item;
+}
+
+.detailed-tracklist .track-title,
+.detailed-tracklist .track-time {
+  display: inline-block;
+}
+
+.detailed-tracklist li {
+  position: relative;
+  padding-right: 70px;
+}
+
+.detailed-tracklist .track-title {
+  color: #e8ecf3;
+}
+
+.detailed-tracklist .track-time {
+  position: absolute;
+  right: 0;
+  top: 12px;
+  color: #bac0cc;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 760px) {
+  .detailed-tracklist li {
+    padding-right: 58px;
+    font-size: 0.95rem;
+  }
+
+  .detailed-tracklist .track-time {
+    font-size: 0.9rem;
+  }
+}
