@@ -2,7 +2,7 @@
 
 A responsive, static website built with HTML, CSS, and JavaScript.
 
-## Preview on Fedora
+## Preview
 
 ```bash
 cd IZIQUEMixes-site
