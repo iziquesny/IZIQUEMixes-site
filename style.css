@@ -1215,4 +1215,34 @@ a.entry.project-link:hover {
   }
 
 }
+.project-date {
+    display: block;
+    font-size: 0.8rem;
+    color: #9ca3af;
+    margin-top: 4px;
+    margin-bottom: 12px;
+}
+/* Clickable technical project cards */
 
+.entry.project-link {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+    transition: transform 0.25s ease,
+                border-color 0.25s ease,
+                background-color 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.entry.project-link:hover,
+.entry.project-link:focus-visible {
+    transform: translateY(-5px);
+    border-color: #8ab4d0;
+    background-color: #1b2028;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    text-decoration: none;
+}
+
+.entry.project-link:active {
+    transform: translateY(-1px);
+}
