@@ -1,8 +1,8 @@
-# IZIQUEMixes — starter portfolio
+# IZIQUEMixes — A home for my music, digital archives, technical projects, and the ideas connecting them.
 
 A responsive, static website built with HTML, CSS, and JavaScript.
 
-## Preview on Fedora
+## Preview
 
 ```bash
 cd IZIQUEMixes-site
